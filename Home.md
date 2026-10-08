@@ -2,6 +2,8 @@
 
 Documentação técnica e de produto do SoundWave, uma plataforma autoral de streaming musical criada para estudo e portfólio.
 
+> **Acesse a versão oficial do SoundWave:** [soundwave-1au.pages.dev](https://soundwave-1au.pages.dev)
+
 ## Navegação
 
 - [Arquitetura](Arquitetura)
