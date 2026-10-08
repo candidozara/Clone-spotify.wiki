@@ -1,8 +1,8 @@
-# SoundWave Wiki
+# [SoundWave — versão oficial publicada](https://soundwave-1au.pages.dev)
+
+## SoundWave Wiki
 
 Documentação técnica e de produto do SoundWave, uma plataforma autoral de streaming musical criada para estudo e portfólio.
-
-> **Acesse a versão oficial do SoundWave:** [soundwave-1au.pages.dev](https://soundwave-1au.pages.dev)
 
 ## Navegação
 
